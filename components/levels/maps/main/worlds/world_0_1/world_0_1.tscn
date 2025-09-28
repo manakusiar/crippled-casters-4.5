@@ -1,7 +1,7 @@
 [gd_scene load_steps=9 format=4 uid="uid://l7f4nyu3m2b7"]
 
-[ext_resource type="Script" uid="uid://ok7k7fks3hfi" path="res://components/levels/maps/game/game_map.gd" id="1_sbd54"]
-[ext_resource type="Script" uid="uid://dho3sbi1wjrc2" path="res://components/levels/maps/game/world_0_1/tile_map_layer.gd" id="4_uvsl6"]
+[ext_resource type="Script" uid="uid://ok7k7fks3hfi" path="res://components/levels/maps/main/worlds/game_map.gd" id="1_sbd54"]
+[ext_resource type="Script" uid="uid://dho3sbi1wjrc2" path="res://components/levels/maps/main/worlds/world_0_1/tile_map_layer.gd" id="4_uvsl6"]
 [ext_resource type="TileSet" uid="uid://bpvvr06acnk4b" path="res://components/levels/tilesets/main_tilemap.tres" id="5_nv8gs"]
 [ext_resource type="Texture2D" uid="uid://dq17c48yymevk" path="res://components/backgrounds/starfields/background_0.png" id="6_o5pgx"]
 [ext_resource type="Texture2D" uid="uid://bck7yaqprkpnb" path="res://components/backgrounds/starfields/background_1.png" id="7_nv8gs"]

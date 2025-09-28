@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://cwupvubxt4y61"]
+
+[ext_resource type="PackedScene" uid="uid://l7f4nyu3m2b7" path="res://components/levels/maps/main/worlds/world_0_1/world_0_1.tscn" id="1_5urlt"]
+
+[node name="MainGame" type="Node"]
+
+[node name="LevelContainer" type="Node" parent="."]
+
+[node name="World01" parent="LevelContainer" instance=ExtResource("1_5urlt")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
