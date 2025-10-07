@@ -36,12 +36,14 @@ func switch_to_scene(scene_name: String):
 
 func switch_world(world_name: String) -> void:
 	var world_path = worlds[world_name]
-	if current_scene_path != scenes["main"]: switch_to_scene("world")
+	if current_scene_path != scenes["main"]: switch_to_scene("main")
 	anim_player.play("fade_out")
 	
 	await anim_player.animation_finished
 	
 	var root_scene = get_tree().current_scene
+	if root_scene == null: return
+	
 	var level_container = root_scene.get_node("LevelContainer")
 	
 	# Remove old level

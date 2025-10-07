@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Crippled Casters"
-run/main_scene="uid://l7f4nyu3m2b7"
+run/main_scene="uid://cwupvubxt4y61"
 config/features=PackedStringArray("4.5", "Forward Plus")
 
 [autoload]

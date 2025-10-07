@@ -1,2 +1,6 @@
+Control
+ColorRect
+VBoxContainer
+HBoxContainer
 CanvasLayer
 Node
