@@ -1,10 +1,7 @@
-res://components/levels/maps/game/world_0_1/world_0_1.tscn
+res://components/levels/maps/main/main_game.tscn
 res://components/levels/tilesets/main_tilemap.tres
 res://components/entities/players/sprites/knight_sprite_frames.tres
 res://components/entities/players/sprites/anomaly_sprite_frames.tres
 res://components/entities/players/sprites/thief_sprite_frames.tres
-res://components/levels/maps/main/world_0_1/world_0_1.tscn
-res://components/levels/maps/main/main_game.tscn
-res://components/levels/maps/main/worlds/world_0_1/world_0_1.tscn
-res://globals/scene_manager/scene_manager.tscn
 res://globals/scene_manager/scene_manager.gd
+res://components/levels/maps/main/worlds/world_0_1/world_0_1.tscn

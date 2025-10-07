@@ -41,7 +41,18 @@ func switch_world(world_name: String) -> void:
 	
 	await anim_player.animation_finished
 	
-	if current_scene_path == get_tree().
+	var root_scene = get_tree().current_scene
+	var level_container = root_scene.get_node("LevelContainer")
+	
+	# Remove old level
+	var levels = level_container.get_children()
+	for level in levels:
+		level.queue_free()
+	
+	# Load new level
+	var new_world = load(world_path)
+	var world_instance = new_world.instantiate()
+	level_container.add_child(world_instance)
 	
 	anim_player.play("fade_in")
 
